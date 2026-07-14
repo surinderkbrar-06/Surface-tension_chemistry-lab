@@ -1,0 +1,6 @@
+{
+  "name": "Surface Tension Chemistry Lab",
+  "description": "An interactive digital chemistry lab guide and virtual experiment simulator for studying surface tension, cohesive forces, and surfactants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
